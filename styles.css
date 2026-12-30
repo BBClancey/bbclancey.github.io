@@ -144,6 +144,17 @@ main {
   color: var(--ink);
 }
 
+.product-thumb {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: calc(var(--radius) - 4px);
+  margin: 0 0 0.9rem;
+  background: #f4f1ec;
+}
+
 .product-card h2 {
   font-family: var(--font-serif);
   font-size: 1.125rem;
